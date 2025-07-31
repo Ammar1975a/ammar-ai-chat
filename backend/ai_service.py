@@ -2,7 +2,7 @@ import openai
 import os
 import time
 from typing import List, Tuple
-from .models import Message
+from models import Message
 
 class AIService:
     def __init__(self):

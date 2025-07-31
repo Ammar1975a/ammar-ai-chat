@@ -6,12 +6,12 @@ import os
 import logging
 from pathlib import Path
 from typing import List
-from .models import (
+from models import (
     Conversation, ConversationCreate, ConversationWithMessages,
     Message, MessageCreate, MessageResponse
 )
-from .database import DatabaseService
-from .ai_service import AIService
+from database import DatabaseService
+from ai_service import AIService
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')

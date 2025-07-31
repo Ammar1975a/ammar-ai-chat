@@ -1,7 +1,6 @@
-from motor.motor_asyncio import AsyncIOMotorClient
 from typing import List, Optional
 import os
-from .models import Conversation, Message, ConversationWithMessages
+from models import Conversation, Message, ConversationWithMessages
 from datetime import datetime
 
 class DatabaseService:

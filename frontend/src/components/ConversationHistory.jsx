@@ -138,6 +138,9 @@ const ConversationHistory = ({
           <div className="text-xs text-gray-400 mt-2">
             متخصص في البولي يوريثان والتقنيات الحديثة
           </div>
+          <div className="text-xs text-orange-600 font-medium mt-2 border-t pt-2">
+            تطوير: Ammar Khlef
+          </div>
         </div>
       </div>
     </div>

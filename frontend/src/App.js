@@ -222,6 +222,7 @@ function App() {
               <div>
                 <h1 className="text-xl font-bold text-gray-800">مساعد تصنيع الأحذية الذكي</h1>
                 <p className="text-sm text-gray-600">متخصص في البولي يوريثان والتقنيات الحديثة</p>
+                <p className="text-xs text-orange-600 font-medium">تطوير: Ammar Khlef</p>
               </div>
             </div>
             
